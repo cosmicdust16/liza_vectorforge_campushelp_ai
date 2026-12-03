@@ -25,3 +25,14 @@ Process of breaking large chunks of text into smaller chunks that an LLM can man
 - recursive character text splitting - (higher preference splitting)paragraphs->lines->words->characters(low). It's the most used
 - document structure based - extension of recursive character text splitter. For special type of documents like codes, markdown files. Uses different separators like class, def, etc.
 - semantic meaning based - still experimental. Compares line by line semantic store to split
+
+<h2> Vector Stores </h2>
+a system designed to store and retrieve data represented as numerical vectors
+
+Key Features
+1. Storage - in memory (ram) or on disk
+2. Similarity search
+3. Indexing - for fast high similarity searches. Eg - clustering, nearest neighbour
+4. CRUD operations - manage the lifecycle of data. creating, reading, updating, deleting
+
+ChromaDB - tenant->database->collection->doc
