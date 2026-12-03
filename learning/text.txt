@@ -1,0 +1,10 @@
+Imagine a student asks a chatbot: "What is the hostel curfew time at my college?" A
+normal AI model (like ChatGPT) has never read your college's rulebook, so it will either say
+"I don't know" or, worse, make up an answer that sounds correct. This is called
+hallucination.
+RAG (Retrieval-Augmented Generation) fixes this. Before the AI answers, we first search
+our own document for the relevant parts, and then give those parts to the AI and say:
+"Answer using only this."
+In this project you will build CampusHelp AI: a small web app that answers student
+questions only from an official College Academic and Hostel Rulebook. This rulebook is a
+local document that public AI models have never seen
