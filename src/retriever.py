@@ -2,7 +2,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.document_loaders import PyPDFLoader
 from sentence_transformers import SentenceTransformer #embedding model
 import chromadb
-#from rank_bm25 import BM25Okapi 
+from rank_bm25 import BM25Okapi 
 
 #STAGE 1
 
@@ -65,3 +65,16 @@ collection.add(
     documents= chunk_texts,
     embeddings=embeddings
 )
+
+
+#BM25
+tokenized_chunks = [text.lower().split() for text in chunk_texts]
+#lower - we don't want capitalization to categorise the same word differently.
+#split - splits the text by whitespaces
+
+#build BM25 index
+bm25 = BM25Okapi(tokenized_chunks)
+#BM25Okapi takes the tokenized documents and builds an index that can calculate relevance scores for search queries.
+
+print("Total chunks in chromadb: ", collection.count())
+print('Total chunks in BM25: ', len(tokenized_chunks))
