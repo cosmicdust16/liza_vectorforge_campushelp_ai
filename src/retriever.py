@@ -149,18 +149,20 @@ def hybrid_search(query, k=3):
         
 
 #testing
-query = "Which courses are available at NITK?"
+# Testing: runs only when retriever.py is executed directly
+if __name__ == "__main__":
+    query = "Which courses are available at NITK?"
 
-print("\nkeyword")
-for result in keyword_search(query):
-    print(result)
+    print("\nkeyword")
+    for result in keyword_search(query):
+        print(result)
 
-print("\nsemantic")
-for result in semantic_search(query):
-    print(result)
+    print("\nsemantic")
+    for result in semantic_search(query):
+        print(result)
 
-print("\nhybrid")
-for result in hybrid_search(query):
-    print(result)
-        
+    print("\nhybrid")
+    for result in hybrid_search(query):
+        print(result)
+            
 
