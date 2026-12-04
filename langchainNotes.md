@@ -36,3 +36,15 @@ Key Features
 4. CRUD operations - manage the lifecycle of data. creating, reading, updating, deleting
 
 ChromaDB - tenant->database->collection->doc
+
+
+<h2>BM25</h2>
+BM25 stands for Best Matching 25. It is a ranking algorithm used by search engines to identify documents relevant to a search query.
+
+BM25 primarily considers three things:
+1. Term frequency (TF): How often does a query word appear in a chunk?
+2. Inverse document frequency (IDF): How rare or informative is that word across all chunks?
+3. Document length: How long is the chunk compared with other chunks?
+
+RRF(reciprocal rank fusion) combines rankings instead of combining raw scores. Used for fusion of keyword and semantic search here. sum of 1/60+rank
+
