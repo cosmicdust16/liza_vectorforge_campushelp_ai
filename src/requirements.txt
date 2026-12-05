@@ -1,0 +1,10 @@
+streamlit
+requests
+fastapi
+uvicorn
+chromadb
+rank-bm25
+sentence-transformers
+huggingface-hub
+python-dotenv
+langchain-text-splitters
