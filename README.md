@@ -2,6 +2,10 @@
 
 # CampusHelp AI — Retrieval-Augmented Generation (RAG)
 
+## Google drive link for the demo-
+ 
+https://drive.google.com/file/d/1boSuOuz2OuAe0lcgSlgYbSc_gC2HIhJZ/view?usp=sharing
+
 ##  Project Overview
 
 CampusHelp AI is a document-based question-answering application developed as part of Project Vectorforge. It uses Retrieval-Augmented Generation (RAG) to answer student questions using information from an academic and hostel handbook.
