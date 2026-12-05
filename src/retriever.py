@@ -151,7 +151,7 @@ def hybrid_search(query, k=3):
 #testing
 # Testing: runs only when retriever.py is executed directly
 if __name__ == "__main__":
-    query = "Which courses are available at NITK?"
+    query = "What is the hostel curfew time??"
 
     print("\nkeyword")
     for result in keyword_search(query):
